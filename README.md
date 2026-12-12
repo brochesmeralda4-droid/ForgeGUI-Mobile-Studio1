@@ -1,4 +1,4 @@
-# ForgeGUI Mobile Studio 3.3.0
+# ForgeGUI Mobile Studio 3.9.1
 
 Editor 3D independente e experimental para Android.
 
@@ -76,3 +76,4 @@ Não é um produto oficial da Roblox, não oferece compatibilidade completa com 
 - As entradas são geradas sob demanda e não são armazenadas individualmente.
 - As ações executam operações reutilizáveis no editor; não representam 100 trilhões de sistemas independentes programados individualmente.
 - Versão Android: 3.9.0 (versionCode 390).
+\n\n## Correção 3.9.1 — estrutura Android e compilação\n- Estrutura do projeto organizada na raiz do repositório, com a pasta `app/` e seus subdiretórios preservados.\n- Workflow atualizado para `setup-android@v4`.\n- Gradle fixado em 8.9, compatível com Android Gradle Plugin 8.7.3.\n- Esta atualização prepara a compilação; o APK ainda precisa ser gerado com sucesso no GitHub Actions e instalado/testado em um dispositivo.\n
